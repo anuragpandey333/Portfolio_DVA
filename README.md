@@ -1,4 +1,3 @@
-# Portfolio_DVA
 # Anurag Pandey — Data Analytics Portfolio
 # [Portfolio Link](https://portfolio-dva.vercel.app/)
 
@@ -12,7 +11,7 @@
 📍 New Delhi, India  
 📧 [anurag057874@gmail.com](mailto:anurag057874@gmail.com)  
 📞 +91 6303945340  
-🔗 [LinkedIn](https://www.linkedin.com/in/anurag-pandey-a9246b324/)
+🔗 [LinkedIn](https://www.linkedin.com/in/anurag-pandey-a9246b324/) 
 🌐 [Portfolio](https://portfolio-dva.vercel.app/)
 
 Student passionate about transforming complex datasets into clear, actionable intelligence. Skilled across the full analytics pipeline — from Python (Pandas, NumPy) and SQL for data processing to Matplotlib, Seaborn, and interactive dashboards with Power BI, Tableau, and Looker Studio.
